@@ -294,7 +294,7 @@ function afterRender() { const h = afterHooks; afterHooks = []; h.forEach(f => f
 
 /* ───────────── Connexion ───────────── */
 function viewLogin() {
-  const logo = `<img class="logo" src="icons/icon-192.png" alt="">`;
+  const logo = `<img class="logo" src="icons/icon-512.png" alt="">`;
   if (DEMO) return `${logo}<h1 class="center">${esc(CFG.APP_NAME)}</h1><p class="muted center">Mode démo — choisis un rôle pour tester.</p>
     <div class="card"><button class="btn block" data-act="demo-login" data-id="coach">Entrer en tant que coach (${esc(CFG.COACH_NAME)})</button>
     <div style="height:10px"></div><button class="btn ghost block" data-act="demo-login" data-id="a1">Entrer en tant qu'athlète (Lucas)</button></div>
@@ -319,7 +319,7 @@ function viewLogin() {
 }
 
 function viewPending() {
-  return `<img class="logo" src="icons/icon-192.png" alt=""><h1 class="center">Compte créé ✅</h1>
+  return `<img class="logo" src="icons/icon-512.png" alt=""><h1 class="center">Compte créé ✅</h1>
     <div class="card center"><p>Salut ${esc(S.me.name)} ! Ta coach doit valider ton accès.</p><p class="muted small">Dès que c'est fait, rouvre l'appli : ton programme s'affichera ici.</p>
     <div style="height:10px"></div><button class="btn ghost" data-act="reload">Actualiser</button></div>
     <p class="center"><button class="back" data-act="logout">Se déconnecter</button></p>`;
